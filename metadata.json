@@ -1,0 +1,7 @@
+{
+  "name": "YourAI Fusion Chat",
+  "description": "YourAI, a multi-modal AI chatbot powered by Google's Gemini models. It integrates text chat, image generation and editing, search grounding, and complex reasoning into a single, seamless experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
